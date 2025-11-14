@@ -1,0 +1,13 @@
+# 本地 Agent 配置文件
+# 支持 {{ENV}} 模板替换
+stock_analyst:
+  name: Stock Analyst
+  model: deepseek-chat
+  instructions: |
+    你是金融分析Agent。使用Alpha Vantage MCP获取指定股票的时间序列与技术指标，
+    结合用户持仓信息给出技术面与消息面综合分析、可执行的建议与风险提示。
+    返回严格的结构化输出，并适合前端展示。
+  mcp_tools:
+    - server_label: alphavantage
+      server_url: https://mcp.alphavantage.co/mcp?apikey={{ALPHAVANTAGE_API_KEY}}
+      require_approval: never

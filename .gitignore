@@ -148,3 +148,14 @@ cython_debug/
 
 # Redis database files
 dump.rdb
+
+# Node & pnpm
+node_modules/
+pnpm-lock.yaml
+*.log
+
+# Streamlit & Python cache
+**/.streamlit/
+sessions.db
+*.db
+**/__pycache__/
